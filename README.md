@@ -1,6 +1,6 @@
 # worktree-kit
 
-CLI tool to simplify git-worktree workflow with automatic config file copying.
+A CLI for creating Git worktrees, setting up their environments, keeping stacked branches in sync, and cleaning up stale worktrees.
 
 ## Why worktree-kit?
 
